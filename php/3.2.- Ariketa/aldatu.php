@@ -81,6 +81,8 @@ https://www.acens.com/comunicacion/wp-content/images/2017/07/crud-white-paper-ac
     josemanuel josemanuel@gmail.com
     egg egg@gmail.com
     ole ole@gmail.com
+    Hola ole@gmail.com
+    ole misHuevos@gmail.com
 
     $result = $mysql-> query("SELECT * FROM `ikasleak`;");
     if (!($sentence = $mysql-> query("SELECT id FROM `ikasleak` WHERE 1;"))) {

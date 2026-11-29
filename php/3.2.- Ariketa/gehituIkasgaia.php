@@ -20,9 +20,16 @@ if (!$sentence->execute()) {
         echo "Akatsa exekuzioan: " . $sentence->connect_errno . " " . $sentence->connect_error;
 }
 
+
+$id = isset($_GET['ikasle_id']);
 $sentence->close();
-//header("Location: Taula.php");
-header("Location: irakasgaienTaula.php");
+//header("Location: Taula.php"); 
+/*while ($row = $sentence -> fetch_assoc()) {}
+<a href="gehituIkasgaiDatuak.php?id=<?=$id = $_GET['id']?>">gehitu</a>
+*/
+header("Location: irakasgaienTaula.php?id=  $id");
+
+//echo '<a href = "irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
 } else {
     echo("<br>Parametroetan akatsa<br>");
 }

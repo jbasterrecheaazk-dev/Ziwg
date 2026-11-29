@@ -1,3 +1,13 @@
+<?php
+/*
+$id = $_GET['id'];
+$mysql = new mysqli("localhost","root","","ikasleak");
+$emaitza = $mysql->query("SELECT * FROM irakasgaiak WHERE ikasle_id=" . $id . ";");
+//$emaitza = $mysql->query("select * from ikasleak where id=" .$id);
+$erab = $emaitza->fetch_assoc();
+$mysql->close();
+*/
+?>
 <!DOCTYPE html>
 <html lang='en'>
 <head>
@@ -9,7 +19,7 @@
 <body>
 
     <form action="gehituIkasgaia.php">
-        <input type="text" name="ikasle_id" placeholder="ikasle_id">
+        <input type="text" name="ikasle_id" placeholder="ikasle_id" value="<?=$id = $_GET['id']?>">
         <input type="text" name="irakasgaia" placeholder="irakasgaia">
         <input type="submit" value="Gorde">
     </form>
