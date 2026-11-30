@@ -1,5 +1,6 @@
 <?php
-if (isset($_GET['ikasle_id']) && isset($_GET['irakasgaia'])) {
+if (isset($_GET['id']) && isset($_GET['izena']) && isset($_GET['email'])) {
+    $id = $_GET['id'];
     $ikasle_id = $_GET['ikasle_id'];
     $irakasgaia = $_GET['irakasgaia'];
 
@@ -7,18 +8,30 @@ if (isset($_GET['ikasle_id']) && isset($_GET['irakasgaia'])) {
 if ($mysql->connect_errno) {
     echo $mysql->connect_errno . " " . $mysql->connect_error;
 }
-if (!($sentence = $mysql->prepare("DELETE FROM `irakasgaiak` WHERE ikasle_id=? AND irakasgaia=?"))) {
+if (!($sentence = $mysql->prepare("DELETE FROM `irakasgaiak` WHERE `id`=?"))) {
     echo "Error." . $mysql->connect_errno . " " . $mysql->connect_error;
 }
-if (!$sentence->bind_param("is", $ikasle_id, $irakasgaia)) {
-    echo "Error." . $sentence->connect_errno . " " . $sentence->connect_error;
-}
-if (!$sentence->execute()) {
-        echo "Akatsa exekuzioan: " . $sentence->connect_errno . " " . $sentence->connect_error;
+if (!$sentence->bind_param("i", $id)) {
+     echo "Parametroen estekatzea gaizki atera da: (" . $sentence->errno . ") " . $sentence->error;
+    }
+    
+    if (!$sentence->execute()) {
+        echo "Akatsa exekuzioan: (" . $sentence->errno . ") " . $sentence->error;
     }
 $sentence->close();
-header("Location: irakasgaienTaula.php");
+header("Location: irakasgaienTaula.php?id=$ikasle_id");
 } else {
-    echo("<br>Parametroetan akatsa<br>");
+    /*
+    8 - 1 - Filosofia
+    echo("<br><p placeholder="id"></p><br>");
+    echo("<br><p placeholder="ikasle_id"></p><br>");
+    echo("<br><p placeholder="irakasgaia"></p><br>");
+    */
+    echo '<br>';
+    echo '<a href="irakasgaienTaula.php?id=$id">itzuli</a>';
+    ?>
+    <!--br>
+    <a href="irakasgaienTaula.php?id=$id">itzuli</a-->
+    <?php
 }
 ?>
