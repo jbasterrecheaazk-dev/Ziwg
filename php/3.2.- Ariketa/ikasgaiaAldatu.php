@@ -47,7 +47,6 @@ if (isset($_GET['id']) && isset($_GET['ikasle_id']) && isset($_GET['irakasgaia']
     if (!($sententzia = $mysqli->prepare("UPDATE irakasgaiak SET irakasgaia=?  WHERE id=?;"))) {
         echo "Prestaketa gaizki atera da: (" . $mysqli->errno . ") " . $mysqli->error;
     }
-    
 
     /* Prestatutako sententzia, 2 fasea: estekatzea y exekuzioa */
     if (!$sententzia->bind_param("si", $irakasgaia, $id)) {
@@ -59,7 +58,14 @@ if (isset($_GET['id']) && isset($_GET['ikasle_id']) && isset($_GET['irakasgaia']
     }
 
     $sententzia->close();
+    header("Location: irakasgaienTaula.php?id=$id");
+    /*
+    ?>
+    <br>
+    <a href="irakasgaienTaula.php">itzuli</a>
+    <?php
     header("Location: irakasgaienTaula.php");
+    */
 } catch (\Throwable $th) {
     echo 'Caught exception: ', $th->getMessage(), "\n";
     /*throw $th;*/
