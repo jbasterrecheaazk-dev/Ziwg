@@ -58,7 +58,7 @@ if (isset($_GET['id']) && isset($_GET['ikasle_id']) && isset($_GET['irakasgaia']
     }
 
     $sententzia->close();
-    header("Location: irakasgaienTaula.php?id=$id");
+    header("Location: irakasgaienTaula.php?id=$ikasle_id");
     /*
     ?>
     <br>
