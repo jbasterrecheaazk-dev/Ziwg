@@ -27,7 +27,7 @@ $sentence->close();
 /*while ($row = $sentence -> fetch_assoc()) {}
 <a href="gehituIkasgaiDatuak.php?id=<?=$id = $_GET['id']?>">gehitu</a>
 */
-header("Location: irakasgaienTaula.php?id=  $id");
+header("Location: irakasgaienTaula.php?id=$id");
 
 //echo '<a href = "irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
 } else {
