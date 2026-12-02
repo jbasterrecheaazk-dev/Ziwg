@@ -21,7 +21,7 @@ while ($row = $result -> fetch_assoc()) {
     echo ($row['id'] . " - " . $row['ikasle_id'] . " - " . $row['irakasgaia'] . " - ");
     echo '<a href="aldatuIkasgaiarenDatuak.php?id=' . $row['id'] . '">aldatu</a>';
     echo ' - ';
-    echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>';
+    echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id']."id2=".$row['ikasle_id'] . '">ezabatu</a>';
     echo '<br>';
     
 }
@@ -34,6 +34,6 @@ echo '<a href="gehituIkasgaiDatuak.php?id=' . $row['id'] . '">gehitu</a>';
 */
 ?>
 <!--echo '<a href=IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>';-->
-<a href="gehituIkasgaiDatuak.php?id=<?=$id = $_GET['id']?>">gehitu</a>
+<a href="gehituIkasgaiDatuak.php?id=<?=$id=$_GET['id']?>">gehitu</a>
 <br>
 <a href="Taula.php">itzuli</a>
