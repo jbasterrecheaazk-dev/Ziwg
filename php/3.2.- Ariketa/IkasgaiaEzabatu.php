@@ -1,22 +1,36 @@
 <?php
-if (isset($_GET['id']) && isset($_GET['id2'])) {
+if (isset($_GET['id'])) {
     $id = $_GET['id'];
-    $ikasleid = $_GET['ikasle_id'];
-    echo '<p>$id</p>';
-    echo '<p>$ikasleid</p>';
+    $mysql = new mysqli("localhost","root","","ikasleak");
+    if ($mysql->connect_errno) {
+        echo $mysql->connect_errno . " " . $mysql->connect_error;
+        }
+        
+        $result = $mysql->query("SELECT * FROM irakasgaiak WHERE id=" . $id . ";");
+        while ($row = $result -> fetch_assoc()) {
+            $ikasleid = $row['ikasle_id'];
+            /*
+    echo ($row['id'] . " - " . $row['ikasle_id'] . " - " . $row['irakasgaia'] . " - ");
+    echo '<a href="aldatuIkasgaiarenDatuak.php?id=' . $row['id'] . '">aldatu</a>';
+    echo ' - ';
+    echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>';
+    echo '<br>';
+    ."id2=".$row['ikasle_id']
+    */
+}
     /*
+     && isset($_GET['id2'])
+     $ikasleid = $_GET['ikasle_id'];
+     echo '<p>$ikasleid</p>';
     && isset($_GET['izena']) && isset($_GET['email'])
     $irakasgaia = $_GET['irakasgaia'];
     DELETE FROM `irakasgaiak` WHERE id = '2' AND ikasle_id = '1';
     */
-    $mysql = new mysqli("localhost","root","","ikasleak");
-if ($mysql->connect_errno) {
-    echo $mysql->connect_errno . " " . $mysql->connect_error;
-}
-if (!($sentence = $mysql->prepare("DELETE FROM irakasgaiak WHERE id=? AND ikasle_id=?;"))) {
+/*FROM irakasgaiak WHERE id=3 AND ikasle_id=2;  AND ikasle_id=? , $ikasleid*/
+if (!($sentence = $mysql->prepare("DELETE FROM irakasgaiak WHERE id=?;"))) {
     echo "Error." . $mysql->connect_errno . " " . $mysql->connect_error;
 }
-if (!$sentence->bind_param("ii", $id, $ikasleid)) {
+if (!$sentence->bind_param("i", $id)) {
      echo "Parametroen estekatzea gaizki atera da: (" . $sentence->errno . ") " . $sentence->error;
     }
     
@@ -25,7 +39,7 @@ if (!$sentence->bind_param("ii", $id, $ikasleid)) {
     }
 $sentence->close();
 //echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>'; if (isset($_GET['id']) && isset($_GET['id2']))
-header("Location: irakasgaienTaula.php?id=$id");
+header("Location: irakasgaienTaula.php?id=$ikasleid");
 } else {
     # code...
     ?>

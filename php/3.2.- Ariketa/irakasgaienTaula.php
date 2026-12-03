@@ -21,9 +21,9 @@ while ($row = $result -> fetch_assoc()) {
     echo ($row['id'] . " - " . $row['ikasle_id'] . " - " . $row['irakasgaia'] . " - ");
     echo '<a href="aldatuIkasgaiarenDatuak.php?id=' . $row['id'] . '">aldatu</a>';
     echo ' - ';
-    echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id']."id2=".$row['ikasle_id'] . '">ezabatu</a>';
+    echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>';
     echo '<br>';
-    
+    /*."id2=".$row['ikasle_id'] */
 }
 $mysql -> close();
 ?>
