@@ -13,7 +13,11 @@
 <?php
 foreach ($data as $row) {
     echo ($row['izena'] . " - " . $row['email'] . " "/* . $row['id']*/);
-    echo '<a href = "irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
+    echo '<a href="irakasgaiak_index.php?id=' . $row['id'] . '">irakasgaiak</a>';
+    /*
+    echo '<a href="?page=editar&id=<?= $row['id']; ?>" type="a" class="btn btn-info">irakasgaiak</a>';
+     echo '<a href="irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
+    */
     echo ' - ';
     echo '<a href = "aldatuDatuak.php?id=' . $row['id'] . '">aldatu</a>';
     echo ' - ';
