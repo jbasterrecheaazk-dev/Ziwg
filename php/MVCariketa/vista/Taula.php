@@ -9,8 +9,25 @@
 </head>
 
 <body>
+    
 <?php
+foreach ($data as $row) {
+    echo ($row['izena'] . " - " . $row['email'] . " - " . $row['id']);
+    echo '<a href = "irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
+    echo ' - ';
+    echo '<a href = "aldatuDatuak.php?id=' . $row['id'] . '">aldatu</a>';
+    echo ' - ';
+    echo '<a href = "ezabatu.php?id=' . $row['id'] . '">ezabatu</a>';
+    echo '<br>';
+}
+
 /*
+<h1>Ikasleak</h1>
+<ul>
+    <?php foreach ($ikasleak as $izena): ?>
+        <li><?= htmlspecialchars($izena) ?>?></li>
+        <?php endforeach; ?>
+</ul>
 $mysql = new mysqli("localhost","root","","ikasleak");
 if ($mysql->connect_errno) {
     echo $mysql->connect_errno . " " . $mysql->connect_error;
@@ -27,10 +44,9 @@ while ($row = $result -> fetch_assoc()) {
     echo '<br>';
 }
 $mysql -> close();
-*/
 
 foreach ($data as $datuak) {
-    echo ($row['izena'] . " - " . $row['email'] . " - " /*. $row['id']*/);
+    echo ($row['izena'] . " - " . $row['email'] . " - " . $row['id']);
     echo '<a href = "irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
     echo ' - ';
     echo '<a href = "aldatuDatuak.php?id=' . $row['id'] . '">aldatu</a>';
@@ -38,8 +54,9 @@ foreach ($data as $datuak) {
     echo '<a href = "ezabatu.php?id=' . $row['id'] . '">ezabatu</a>';
     echo '<br>';
 }
+*/
 ?>
-<br>
-<a href = "gehituDatuak.php">gehitu</a>
+<!--br>
+<a href = "gehituDatuak.php">gehitu</a-->
 </body>
 </html>

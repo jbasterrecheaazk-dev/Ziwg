@@ -1,5 +1,25 @@
 <?php
-class ikasleak_model {
+
+class ikasleak {
+    private $db;
+    private $ikasleak;
+    public function __construct(){
+        $this->db=connect::conexioa();
+        $this->ikasleak=array();
+    }
+    public function get_ikasleak(){
+        $consulta=$this->db->query("SELECT * FROM ikasleak;");
+        while ($line=$consulta->fetch_assoc()) {
+            $this->ikasleak[]=$line;
+        }
+        return $this->ikasleak;
+    }
+}
+    /*
+    public static function ikasleZerrenda(): array {
+        return ['id', 'izena', 'email'];
+    }
+    id izena email
     private $db;
     private $ikasleak;
 
@@ -18,4 +38,5 @@ class ikasleak_model {
         return $this->ikasleak;
     }
 }
+    */
 ?>

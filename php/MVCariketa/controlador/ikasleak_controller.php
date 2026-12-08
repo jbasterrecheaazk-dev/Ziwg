@@ -1,6 +1,20 @@
 <?php
+
+require_once("modeloa/ikasleak.php");
+$ikas = new ikasleak();
+$data = $ikas->get_ikasleak();
+require_once("vista/Taula.php");
+/*
 require_once("modeloa\ikasleak_model.php");
+class ikasleak_controller {
+    public function index(): void {
+        $ikasleak = Ikaslea::guztiak();
+        require("vista/Taula.php");
+    }
+}
+
 $ikas = new ikasleak_model();
 $data = $ikas -> get_ikasleak();
 require_once("vista/Taula.php");
+*/
 ?>
