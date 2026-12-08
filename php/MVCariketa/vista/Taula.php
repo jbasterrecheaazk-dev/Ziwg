@@ -12,7 +12,7 @@
     
 <?php
 foreach ($data as $row) {
-    echo ($row['izena'] . " - " . $row['email'] . " - " . $row['id']);
+    echo ($row['izena'] . " - " . $row['email'] . " "/* . $row['id']*/);
     echo '<a href = "irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
     echo ' - ';
     echo '<a href = "aldatuDatuak.php?id=' . $row['id'] . '">aldatu</a>';
