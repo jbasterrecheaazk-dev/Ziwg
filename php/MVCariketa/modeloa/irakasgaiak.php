@@ -1,14 +1,15 @@
 <?php
 
 class irakasgaiak {
+    //$id = $_GET['id'];
     private $db;
     private $irakasgaiak;
     public function __construct(){
         $this->db=connect::conexioa();
         $this->irakasgaiak=array();
     }
-    public function get_irakasgaiak(){
-        $consulta=$this->db->query("SELECT * FROM irakasgaiak;");
+    public function get_irakasgaiak($id){
+        $consulta=$this->db->query("SELECT * FROM irakasgaiak WHERE ikasle_id=" . $_GET['id'] . ";");
         while ($line=$consulta->fetch_assoc()) {
             $this->irakasgaiak[]=$line;
         }
@@ -16,6 +17,7 @@ class irakasgaiak {
     }
 }
     /*
+     WHERE ikasle_id=" . $row['id'] . "
     public static function ikasleZerrenda(): array {
         return ['id', 'izena', 'email'];
     }
