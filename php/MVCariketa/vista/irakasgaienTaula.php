@@ -54,6 +54,7 @@ $mysql -> close();
 
 
 <br>
+<a href="index.php">itzuli</a>
 <?php
 /*
 echo '<a href="gehituIkasgaiDatuak.php?id=' . $row['id'] . '">gehitu</a>';
