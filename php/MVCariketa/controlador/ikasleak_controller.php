@@ -1,12 +1,21 @@
 <?php
 
-require_once("modeloa/ikasleak.php");
+
+
+
+if (isset($_GET['value']) === '1') {
+    echo "fff";
+    /*
+    public static function conexioa() {
+        $mysql = new mysqli("localhost","root","","ikasleak");
+        $mysql -> query("SET NAMES 'utf8'");
+        return $mysql;
+    }*/
+} else {
+    require_once("modeloa/ikasleak.php");
 $ikas = new ikasleak();
 $data = $ikas->get_ikasleak();
 require_once("vista/Taula.php");
-
-if (isset($_GET['id']) === 'aldatu') {
-    echo "fff";
 }
 
 /*public static function bideratu(): void {
