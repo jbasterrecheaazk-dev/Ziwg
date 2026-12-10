@@ -1,36 +1,4 @@
 <?php
-//(isset($_GET['id']) && isset($_GET['izena']) && isset($_GET['email']))
-
-/*
-if (isset($_GET['id']) && isset($_GET['izena']) && isset($_GET['email'])) {
-    try {
-    $id = $_GET['id'];
-    $izena = $_GET['izena'];
-    $email = $_GET['email'];
-
-    $mysqli = new mysqli("localhost", "root", "", "ikasleak");
-    if ($mysqli->connect_errno) {
-        echo "Akatsa MySQL konexioan: (" . $mysqli->connect_errno . ") " . $mysqli->connect_error;
-    }
-    
-    Prestatutako sententzia, 1 fasea: prestaketa 
-    if (!($sententzia = $mysqli->prepare("UPDATE ikasleak  SET izena=?,email=? WHERE id=?;"))) {
-        echo "Prestaketa gaizki atera da: (" . $mysqli->errno . ") " . $mysqli->error;
-    }
-    
-    Prestatutako sententzia, 2 fasea: estekatzea y exekuzioa 
-    if (!$sententzia->bind_param("ssi", $izena, $email, $id)) {
-        echo "Parametroen estekatzea gaizki atera da: (" . $sententzia->errno . ") " . $sententzia->error;
-    }
-    
-    if (!$sententzia->execute()) {
-        echo "Akatsa exekuzioan: (" . $sententzia->errno . ") " . $sententzia->error;
-    }
-    
-    gomendagarria da itxiera esplizitua egitea 
-    $sententzia->close();
-*/
-
 if (isset($_GET['id']) && isset($_GET['ikasle_id']) && isset($_GET['irakasgaia'])) {
     try {
     $id = $_GET['id'];
@@ -86,5 +54,36 @@ if (isset($_GET['id']) && isset($_GET['ikasle_id']) && isset($_GET['irakasgaia']
     $sentence->close();
     */
     //header("Location: Taula.php");
+    //(isset($_GET['id']) && isset($_GET['izena']) && isset($_GET['email']))
+
+/*
+if (isset($_GET['id']) && isset($_GET['izena']) && isset($_GET['email'])) {
+    try {
+    $id = $_GET['id'];
+    $izena = $_GET['izena'];
+    $email = $_GET['email'];
+
+    $mysqli = new mysqli("localhost", "root", "", "ikasleak");
+    if ($mysqli->connect_errno) {
+        echo "Akatsa MySQL konexioan: (" . $mysqli->connect_errno . ") " . $mysqli->connect_error;
+    }
+    
+    Prestatutako sententzia, 1 fasea: prestaketa 
+    if (!($sententzia = $mysqli->prepare("UPDATE ikasleak  SET izena=?,email=? WHERE id=?;"))) {
+        echo "Prestaketa gaizki atera da: (" . $mysqli->errno . ") " . $mysqli->error;
+    }
+    
+    Prestatutako sententzia, 2 fasea: estekatzea y exekuzioa 
+    if (!$sententzia->bind_param("ssi", $izena, $email, $id)) {
+        echo "Parametroen estekatzea gaizki atera da: (" . $sententzia->errno . ") " . $sententzia->error;
+    }
+    
+    if (!$sententzia->execute()) {
+        echo "Akatsa exekuzioan: (" . $sententzia->errno . ") " . $sententzia->error;
+    }
+    
+    gomendagarria da itxiera esplizitua egitea 
+    $sententzia->close();
+*/
 }
 ?>

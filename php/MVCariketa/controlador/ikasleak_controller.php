@@ -5,6 +5,13 @@ $ikas = new ikasleak();
 $data = $ikas->get_ikasleak();
 require_once("vista/Taula.php");
 
+public static function bideratu(): void {
+        if (isset($_GET['action']) && $_GET['action'] === 'produktuak') {
+            $produktuakController = new ProduktuakController();
+            $produktuakController->index();
+            exit;
+        }
+    }
 /*
 require_once("vista/irakasgaiak.php");
 $ikastaro = new irakasgaiak();

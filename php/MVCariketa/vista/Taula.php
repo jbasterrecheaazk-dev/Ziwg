@@ -19,9 +19,9 @@ foreach ($data as $row) {
      echo '<a href="irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';
     */
     echo ' - ';
-    echo '<a href = "aldatuDatuak.php?id=' . $row['id'] . '">aldatu</a>';
+    echo '<a href = "ikasleak_controller.php?id=' . $row['id'] . " - " .  . '">aldatu</a>';
     echo ' - ';
-    echo '<a href = "ezabatu.php?id=' . $row['id'] . '">ezabatu</a>';
+    echo '<a href = "ikasleak_controller.php?id=' . $row['id'] . '">ezabatu</a>';
     echo '<br>';
 }
 

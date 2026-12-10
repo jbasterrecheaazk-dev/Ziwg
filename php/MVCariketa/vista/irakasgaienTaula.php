@@ -18,7 +18,7 @@ foreach ($data as $row) {
     echo ' - ';
     echo '<a href="IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>';
     echo '<br>';
-    /*."id2=".$row['ikasle_id'] */
+    /* ."id2=".$row['ikasle_id'] */
 }
 
 /*
