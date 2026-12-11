@@ -7,7 +7,6 @@ class connect{
         return $mysql;
     }
 }
-
 /*
 class db {
     

@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    
+    <!--a require></a-->
 <?php
 foreach ($data as $row) {
     echo ($row['izena'] . " - " . $row['email'] . " "/* . $row['id']*/);
@@ -60,7 +60,7 @@ foreach ($data as $datuak) {
 }
 */
 ?>
-<!--br>
-<a href = "gehituDatuak.php">gehitu</a-->
+<br>
+<a href = "vista/gehituDatuak.php">gehitu</a>
 </body>
 </html>

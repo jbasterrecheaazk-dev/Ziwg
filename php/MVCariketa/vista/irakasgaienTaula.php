@@ -14,9 +14,9 @@
 
 foreach ($data as $row) {
     echo ($row['id'] . " - " . $row['ikasle_id'] . " - " . $row['irakasgaia'] . " - ");
-    echo '<a href="irakasgaiak_controller.php?id=' . $row['id'] . '" value=1>aldatu</a>';
+    echo '<a href="controlador/irakasgaiak_controller.php?id=' . $row['id'] . '" value=1>aldatu</a>';
     echo ' - ';
-    echo '<a href="irakasgaiak_controller.php?id=' . $row['id'] . '" value=2>ezabatu</a>';
+    echo '<a href="controlador/irakasgaiak_controller.php?id=' . $row['id'] . '" value=2>ezabatu</a>';
     echo '<br>';
     /* ."id2=".$row['ikasle_id'] */
 }
