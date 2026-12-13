@@ -7,10 +7,15 @@
     <link rel='stylesheet' href='main.css'>
 </head>
 <body>
-    <form action="../db/gehitu.php">
+    <form action="../controlador/ikasleak_controller.php">
+    <!--form action="../db/gehitu.php"-->
         <input type="text" name="izena" placeholder="izena">
         <input type="text" name="email" placeholder="email">
         <input type="submit" value="Gorde">
+        <?php
+        require("../controlador/ikasleak_controller.php");
+        Controladorea::GehituDatuak();
+        ?>
     </form>
     <!--
     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur, veniam modi. Dicta dolore ullam fugiat. Temporibus placeat harum et tempora autem nostrum molestiae repudiandae dolore aliquam, aspernatur a vero ipsam.</p>
