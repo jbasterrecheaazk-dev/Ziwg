@@ -1,15 +1,18 @@
 <?php
 
-class connect{
+class connect {
     public static function conexioa() {
         $mysql = new mysqli("localhost","root","","ikasleak");
         $mysql -> query("SET NAMES 'utf8'");
         return $mysql;
     }
     public static function GehituDatuak() {
+        $izena = $_GET['izena'];
+        $email = $_GET['email'];
+        
         $mysql = new mysqli("localhost","root","","ikasleak");
         $mysql -> query("SET NAMES 'utf8'");
-        
+
         if ($mysql->connect_errno) {
     echo $mysql->connect_errno . " " . $mysql->connect_error;
     }

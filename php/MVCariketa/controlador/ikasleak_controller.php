@@ -1,27 +1,29 @@
 <?php
+
+/*class Controladorea {
+
+public static function TaulaOsatu() {
+
 if (isset($_GET['id']) === '1') {
     echo "fff";
-    /*
+    
     public static function conexioa() {
         $mysql = new mysqli("localhost","root","","ikasleak");
         $mysql -> query("SET NAMES 'utf8'");
         return $mysql;
-    }*/
-} else {
-    require_once("modeloa/ikasleak.php");
-$ikas = new ikasleak();
-$data = $ikas->get_ikasleak();
-require_once("vista/Taula.php");
-}
+    }
+} 
+}*/
 
-class Controladorea {
-     public static function GehituDatuak() {
+//public static function GehituDatuak() {
         if (isset($_GET['izena']) && isset($_GET['email'])) {
     $izena = $_GET['izena'];
     $email = $_GET['email'];
-
+    //connect::GehituDatuak();
+    require_once __DIR__ . '/../db/db.php';
     connect::GehituDatuak();
     /*$mysql = new mysqli("localhost","root","","ikasleak");
+    $_GET[$izena], $_GET[$email]
 if ($mysql->connect_errno) {
     echo $mysql->connect_errno . " " . $mysql->connect_error;
 }
@@ -40,12 +42,19 @@ if (!$sentence->execute()) {
 
 $sentence->close();
 */
-header("Location: Taula.php");
-        } else {
-            echo("<br>Parametroetan akatsa<br>");
+header("Location: ../index.php");
         }
+        /*else {
+            echo("<br>Parametroetan akatsa<br>");
+        }*/
+        else {
+    require_once("modeloa/ikasleak.php");
+    $ikas = new ikasleak();
+    $data = $ikas->get_ikasleak();
+    require_once("vista/Taula.php");
     }
-}
+//}
+//}
 /*public static function bideratu(): void {
         if (isset($_GET['action']) && $_GET['action'] === 'produktuak') {
             $produktuakController = new ProduktuakController();

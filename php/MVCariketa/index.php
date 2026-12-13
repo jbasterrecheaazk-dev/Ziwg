@@ -3,6 +3,7 @@
 //require("vista/Taula.php");
 require_once("db/db.php");
 require_once("controlador/ikasleak_controller.php");
+connect::conexioa();
+//Controladorea::TaulaOsatu();
 //Taula::ikasleTaula();
-//db::conectar();
 ?>

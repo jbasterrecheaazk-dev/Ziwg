@@ -12,10 +12,13 @@
         <input type="text" name="izena" placeholder="izena">
         <input type="text" name="email" placeholder="email">
         <input type="submit" value="Gorde">
-        <?php
+        <!--?php
+        action="<?php
+        //Controladorea::GehituDatuak();
+        ?>"
         require("../controlador/ikasleak_controller.php");
         Controladorea::GehituDatuak();
-        ?>
+        ?-->
     </form>
     <!--
     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur, veniam modi. Dicta dolore ullam fugiat. Temporibus placeat harum et tempora autem nostrum molestiae repudiandae dolore aliquam, aspernatur a vero ipsam.</p>
