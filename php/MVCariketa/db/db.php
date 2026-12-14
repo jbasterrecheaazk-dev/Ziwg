@@ -50,6 +50,14 @@ class connect {
                         $sentence->close();
                         return $mysql;
     }
+    public static function LortuAldatzekoDatuak(){
+        $id = $_GET['id'];
+        $mysql = new mysqli("localhost","root","","ikasleak");
+        $emaitza = $mysql->query("SELECT * FROM ikasleak WHERE id=" . $id . ";");
+        $erab = $emaitza->fetch_assoc();
+        $mysql->close();
+        return $erab;
+    }
 }
 /*
 class db {

@@ -19,7 +19,7 @@ foreach ($data as $row) {
      echo '<a href="irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';  id2=' . $row['id'] . ' 
     */
     echo ' - ';
-    echo '<a href = "../MVCariketa/controlador/ikasleak_controller.php?id=' . $row['id'] . '" value=1>aldatu</a>';
+    echo '<a href = "vista/aldatuDatuak.php?id=' . $row['id'] . '" value=1>aldatu</a>';
     echo ' - ';
     echo '<a href = "controlador/ikasleak_controller.php?id=' . $row['id'] . '" value=2>ezabatu</a>';
     echo '<br>';
