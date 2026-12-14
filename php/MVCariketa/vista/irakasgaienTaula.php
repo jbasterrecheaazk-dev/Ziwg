@@ -48,11 +48,11 @@ while ($row = $result -> fetch_assoc()) {
     ."id2=".$row['ikasle_id'] 
 }
 $mysql -> close();
+C:\Users\j_basterrecheaazk\Desktop\Ziwg\php\MVCariketa\vista\gehituIkasgaiDatuak.php
 */
 ?>
-
-
-
+<!--a href="../vista/gehituIkasgaiDatuak.php?id=<?//$id=$_GET['id']?>">gehitu</a-->
+<a href="../MVCariketa/vista/gehituIkasgaiDatuak.php?id=<?=$id=$_GET['id']?>">gehitu</a>
 <br>
 <a href="index.php">itzuli</a>
 <?php
@@ -61,6 +61,5 @@ echo '<a href="gehituIkasgaiDatuak.php?id=' . $row['id'] . '">gehitu</a>';
 */
 ?>
 <!--echo '<a href=IkasgaiaEzabatu.php?id=' . $row['id'] . '">ezabatu</a>';>
-<a href="gehituIkasgaiDatuak.php?id=<?/*=$id=$_GET['id']*/?>">gehitu</a>
 <br>
 <a href="Taula.php">itzuli</a-->

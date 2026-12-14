@@ -16,12 +16,12 @@ if (isset($_GET['id']) === '1') {
 }*/
 
 //public static function GehituDatuak() {
-        if (isset($_GET['izena']) && isset($_GET['email'])) {
+if (isset($_GET['izena']) && isset($_GET['email'])) {
     $izena = $_GET['izena'];
     $email = $_GET['email'];
-    //connect::GehituDatuak();
     require_once __DIR__ . '/../db/db.php';
     connect::GehituDatuak();
+    //connect::GehituDatuak();
     /*$mysql = new mysqli("localhost","root","","ikasleak");
     $_GET[$izena], $_GET[$email]
 if ($mysql->connect_errno) {
@@ -43,7 +43,7 @@ if (!$sentence->execute()) {
 $sentence->close();
 */
 header("Location: ../index.php");
-        }
+}
         /*else {
             echo("<br>Parametroetan akatsa<br>");
         }*/

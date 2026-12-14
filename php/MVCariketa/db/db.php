@@ -14,22 +14,41 @@ class connect {
         $mysql -> query("SET NAMES 'utf8'");
 
         if ($mysql->connect_errno) {
-    echo $mysql->connect_errno . " " . $mysql->connect_error;
-    }
-
-    if (!($sentence = $mysql->prepare("INSERT INTO ikasleak(izena, email) VALUES (?, ?)"))) {
-        echo "Error." . $mysql->connect_errno . " " . $mysql->connect_error;
-    }
-
-    if (!$sentence->bind_param("ss", $izena, $email)) {
-        echo "Error." . $sentence->connect_errno . " " . $sentence->connect_error;
-        }
-
-        if (!$sentence->execute()) {
-            echo "Akatsa exekuzioan: " . $sentence->connect_errno . " " . $sentence->connect_error;
+            echo $mysql->connect_errno . " " . $mysql->connect_error;
             }
-            $sentence->close();
-            return $mysql;
+            if (!($sentence = $mysql->prepare("INSERT INTO ikasleak(izena, email) VALUES (?, ?)"))) {
+                echo "Error." . $mysql->connect_errno . " " . $mysql->connect_error;
+                }
+                if (!$sentence->bind_param("ss", $izena, $email)) {
+                    echo "Error." . $sentence->connect_errno . " " . $sentence->connect_error;
+                    }
+                    if (!$sentence->execute()) {
+                        echo "Akatsa exekuzioan: " . $sentence->connect_errno . " " . $sentence->connect_error;
+                        }
+                        $sentence->close();
+                        return $mysql;
+    }
+    public static function GehituIkasgaia() {
+        $ikasel_id = $_GET['ikasle_id'];
+        $irakasgaia = $_GET['irakasgaia'];
+
+        $mysql = new mysqli("localhost","root","","ikasleak");
+        $mysql -> query("SET NAMES 'utf8'");
+
+        if ($mysql->connect_errno) {
+            echo $mysql->connect_errno . " " . $mysql->connect_error;
+            }
+            if (!($sentence = $mysql->prepare("INSERT INTO `irakasgaiak`(`id`, `ikasle_id`, `irakasgaia`) VALUES ('', ?, ?)"))) {
+                echo "Error." . $mysql->connect_errno . " " . $mysql->connect_error;
+                }
+                if (!$sentence->bind_param("is", $ikasel_id, $irakasgaia)) {
+                    echo "Error." . $sentence->connect_errno . " " . $sentence->connect_error;
+                    }
+                    if (!$sentence->execute()) {
+                        echo "Akatsa exekuzioan: " . $sentence->connect_errno . " " . $sentence->connect_error;
+                        }
+                        $sentence->close();
+                        return $mysql;
     }
 }
 /*
