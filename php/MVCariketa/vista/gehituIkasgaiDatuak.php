@@ -18,7 +18,7 @@ $mysql->close();
 </head>
 <body>
 
-    <form action="../controlador/ikasleak_controller.php">
+    <form action="../controlador/irakasgaiak_controller.php">
         <input type="text" name="ikasle_id" placeholder="ikasle_id" value="<?=$id = $_GET['id']?>">
         <input type="text" name="irakasgaia" placeholder="irakasgaia">
         <input type="submit" value="Gorde">
