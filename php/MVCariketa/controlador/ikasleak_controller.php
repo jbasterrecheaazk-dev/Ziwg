@@ -1,6 +1,32 @@
 <?php
-
-/*class Controladorea {
+if (isset($_GET['izena']) && isset($_GET['email'])) {
+    $izena = $_GET['izena'];
+    $email = $_GET['email'];
+    require_once __DIR__ . '/../db/db.php';
+    connect::GehituDatuak();
+    
+header("Location: ../index.php");
+} else {
+    //require_once("../php/MVCariketa/modeloa/ikasleak.php");
+    require_once("modeloa/ikasleak.php");
+    $ikas = new ikasleak();
+    $data = $ikas->get_ikasleak();
+    require_once("vista/Taula.php");
+    }
+class Controladorea {
+    public static function TaulaOsatu() {
+        if (isset($_GET['id'])) {
+            $id = $_GET['id'];
+            require_once("db/db.php");
+            connect::LortuAldatzekoDatuak();
+            /*$mysql = new mysqli("localhost","root","","ikasleak");
+            $emaitza = $mysql->query("SELECT * FROM ikasleak WHERE id=" . $id . ";");
+            $erab = $emaitza->fetch_assoc();
+            $mysql->close();*/
+        }
+    }
+}
+    /*class Controladorea {
 
 public static function TaulaOsatu() {
 
@@ -16,11 +42,6 @@ if (isset($_GET['id']) === '1') {
 }*/
 
 //public static function GehituDatuak() {
-if (isset($_GET['izena']) && isset($_GET['email'])) {
-    $izena = $_GET['izena'];
-    $email = $_GET['email'];
-    require_once __DIR__ . '/../db/db.php';
-    connect::GehituDatuak();
     //connect::GehituDatuak();
     /*$mysql = new mysqli("localhost","root","","ikasleak");
     $_GET[$izena], $_GET[$email]
@@ -42,17 +63,9 @@ if (!$sentence->execute()) {
 
 $sentence->close();
 */
-header("Location: ../index.php");
-}
-        /*else {
+    /*else {
             echo("<br>Parametroetan akatsa<br>");
         }*/
-        else {
-    require_once("modeloa/ikasleak.php");
-    $ikas = new ikasleak();
-    $data = $ikas->get_ikasleak();
-    require_once("vista/Taula.php");
-    }
 //}
 //}
 /*public static function bideratu(): void {

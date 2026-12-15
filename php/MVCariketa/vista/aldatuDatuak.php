@@ -1,8 +1,12 @@
 <?php
 $id = $_GET['id'];
-header("Location: ../controlador/ikasleak_controller.php");
+require_once("../controlador/ikasleak_controller.php");
+//require_once __DIR__ . '../controlador/ikasleak_controller.php';
+Controladorea::TaulaOsatu();
+//header("Location: ../controlador/ikasleak_controller.php");
 
 /*
+
 $mysql = new mysqli("localhost","root","","ikasleak");
 $emaitza = $mysql->query("SELECT * FROM ikasleak WHERE id=" . $id . ";");
 $erab = $emaitza->fetch_assoc();

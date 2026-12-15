@@ -12,12 +12,8 @@
     <!--a require></a-->
 <?php
 foreach ($data as $row) {
-    echo ($row['izena'] . " - " . $row['email'] . " "/* . $row['id']*/);
+    echo ($row['izena'] . " - " . $row['email'] . " ");
     echo '<a href="irakasgaiak_index.php?id=' . $row['id'] . '">irakasgaiak</a>';
-    /*
-    echo '<a href="?page=editar&id=<?= $row['id']; ?>" type="a" class="btn btn-info">irakasgaiak</a>';
-     echo '<a href="irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';  id2=' . $row['id'] . ' 
-    */
     echo ' - ';
     echo '<a href = "vista/aldatuDatuak.php?id=' . $row['id'] . '" value=1>aldatu</a>';
     echo ' - ';
@@ -26,6 +22,9 @@ foreach ($data as $row) {
 }
 
 /*
+ . $row['id']
+echo '<a href="?page=editar&id=<?= $row['id']; ?>" type="a" class="btn btn-info">irakasgaiak</a>';
+     echo '<a href="irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';  id2=' . $row['id'] . ' 
 <h1>Ikasleak</h1>
 <ul>
     <?php foreach ($ikasleak as $izena): ?>
