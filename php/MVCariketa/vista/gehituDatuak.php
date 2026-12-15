@@ -14,6 +14,15 @@
         <input type="submit" value="Gorde">
         <!--?php
         action="<?php
+        //echo '<form action="../controlador/ikasleak_controller.php">';
+        //echo '<input type="text" name="izena" placeholder="izena">';
+        //echo ' - ';
+        //echo '<input type="text" name="email" placeholder="email">';
+        //echo '<br>';
+        //echo ' - ';
+        //echo '<input type="submit" value="Gorde">';
+        //echo '<br>';
+        //echo '</form>';
         //Controladorea::GehituDatuak();
         ?>"
         require("../controlador/ikasleak_controller.php");
