@@ -1,9 +1,11 @@
 <?php
-$id = $_GET['id'];
-require_once '../controlador/ikasleak_controller.php';
+$id = isset($_GET['id']);
+//$id=$_GET['id'];
+require '../controlador/ikasleak_controller.php';
 //require_once("\controlador\ikasleak_controller.php");
+//$row['id']
 //require_once __DIR__ . '/controlador/ikasleak_controller.php';
-//Controladorea::TaulaOsatu();
+Controladorea::TaulaOsatu();
 //header("Location: ../controlador/ikasleak_controller.php");
 
 /*
@@ -19,7 +21,7 @@ $mysql->close();
 <head>
     <meta charset='utf-8'>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Page Title</title>
+    <title>Aldatu Datuak</title>
     <link rel='stylesheet' href='main.css'>
 </head>
 <body>

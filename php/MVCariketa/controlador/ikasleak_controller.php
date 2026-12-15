@@ -1,12 +1,8 @@
 <?php
-/*
+
 class Controladorea {
     public static function TaulaOsatu() {
-        
-    }
-}
-*/
-if (isset($_GET['id'])) {
+        if (isset($_GET['id'])) {
             $id = $_GET['id'];
             require_once '../db/db.php';
             connect::LortuAldatzekoDatuak();
@@ -16,7 +12,11 @@ if (isset($_GET['id'])) {
             $mysql->close();*/
             header("Location: ../vista/aldatuDatuak.php");
         }
- else if (isset($_GET['izena']) && isset($_GET['email'])) {
+    }
+}
+
+
+if (isset($_GET['izena']) && isset($_GET['email'])) {
     $izena = $_GET['izena'];
     $email = $_GET['email'];
     require_once __DIR__ . '/../db/db.php';
@@ -26,6 +26,7 @@ header("Location: ../index.php");
 } else {
     //require_once("../php/MVCariketa/modeloa/ikasleak.php");
     require_once("modeloa/ikasleak.php");
+    //require_once '../Ziwg/php/MVCariketa/modeloa/ikasleak.php';
     $ikas = new ikasleak();
     $data = $ikas->get_ikasleak();
     require_once("vista/Taula.php");
