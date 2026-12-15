@@ -1,8 +1,9 @@
 <?php
 $id = $_GET['id'];
-require_once("../controlador/ikasleak_controller.php");
-//require_once __DIR__ . '../controlador/ikasleak_controller.php';
-Controladorea::TaulaOsatu();
+require_once '../controlador/ikasleak_controller.php';
+//require_once("\controlador\ikasleak_controller.php");
+//require_once __DIR__ . '/controlador/ikasleak_controller.php';
+//Controladorea::TaulaOsatu();
 //header("Location: ../controlador/ikasleak_controller.php");
 
 /*

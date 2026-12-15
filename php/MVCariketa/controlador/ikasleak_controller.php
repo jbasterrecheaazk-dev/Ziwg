@@ -1,5 +1,22 @@
 <?php
-if (isset($_GET['izena']) && isset($_GET['email'])) {
+/*
+class Controladorea {
+    public static function TaulaOsatu() {
+        
+    }
+}
+*/
+if (isset($_GET['id'])) {
+            $id = $_GET['id'];
+            require_once '../db/db.php';
+            connect::LortuAldatzekoDatuak();
+            /*$mysql = new mysqli("localhost","root","","ikasleak");
+            $emaitza = $mysql->query("SELECT * FROM ikasleak WHERE id=" . $id . ";");
+            $erab = $emaitza->fetch_assoc();
+            $mysql->close();*/
+            header("Location: ../vista/aldatuDatuak.php");
+        }
+ else if (isset($_GET['izena']) && isset($_GET['email'])) {
     $izena = $_GET['izena'];
     $email = $_GET['email'];
     require_once __DIR__ . '/../db/db.php';
@@ -13,19 +30,6 @@ header("Location: ../index.php");
     $data = $ikas->get_ikasleak();
     require_once("vista/Taula.php");
     }
-class Controladorea {
-    public static function TaulaOsatu() {
-        if (isset($_GET['id'])) {
-            $id = $_GET['id'];
-            require_once("db/db.php");
-            connect::LortuAldatzekoDatuak();
-            /*$mysql = new mysqli("localhost","root","","ikasleak");
-            $emaitza = $mysql->query("SELECT * FROM ikasleak WHERE id=" . $id . ";");
-            $erab = $emaitza->fetch_assoc();
-            $mysql->close();*/
-        }
-    }
-}
     /*class Controladorea {
 
 public static function TaulaOsatu() {
