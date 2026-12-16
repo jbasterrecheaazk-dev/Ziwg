@@ -7,13 +7,15 @@
     <link rel='stylesheet' href='main.css'>
 </head>
 <body>
-    <form action="../controlador/ikasleak_controller.php">
+    <form action="<?php require("../controlador/ikasleak_controller.php");
+        Controladorea::Gehitu();?>">
     <!--form action="../db/gehitu.php"-->
         <input type="text" name="izena" placeholder="izena">
         <input type="text" name="email" placeholder="email">
         <input type="submit" value="Gorde">
         <!--?php
         action="<?php
+        //action="../controlador/ikasleak_controller.php"
         //echo '<form action="../controlador/ikasleak_controller.php">';
         //echo '<input type="text" name="izena" placeholder="izena">';
         //echo ' - ';
@@ -25,8 +27,7 @@
         //echo '</form>';
         //Controladorea::GehituDatuak();
         ?>"
-        require("../controlador/ikasleak_controller.php");
-        Controladorea::GehituDatuak();
+        
         ?-->
     </form>
     <!--

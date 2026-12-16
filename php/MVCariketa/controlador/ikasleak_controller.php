@@ -13,9 +13,26 @@ class Controladorea {
             header("Location: ../vista/aldatuDatuak.php");
         }
     }
+    public static function Taula() {
+        require_once("modeloa/ikasleak.php");
+    //require_once '../Ziwg/php/MVCariketa/modeloa/ikasleak.php';
+    $ikas = new ikasleak();
+    $data = $ikas->get_ikasleak();
+    require_once("vista/Taula.php");
+    }
+    public static function Gehitu() {
+        if (isset($_GET['izena']) && isset($_GET['email'])) {
+    $izena = $_GET['izena'];
+    $email = $_GET['email'];
+    require_once __DIR__ . '/../db/db.php';
+    connect::GehituDatuak();
+    
+    header("Location: ../index.php");
+        }
+    }
 }
 
-
+/*
 if (isset($_GET['izena']) && isset($_GET['email'])) {
     $izena = $_GET['izena'];
     $email = $_GET['email'];
@@ -31,7 +48,7 @@ header("Location: ../index.php");
     $data = $ikas->get_ikasleak();
     require_once("vista/Taula.php");
     }
-    /*class Controladorea {
+    class Controladorea {
 
 public static function TaulaOsatu() {
 
