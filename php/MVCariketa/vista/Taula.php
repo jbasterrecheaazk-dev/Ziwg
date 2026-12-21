@@ -9,24 +9,36 @@
 </head>
 
 <body>
-    <!--a require></a-->
+    <a href=""></a>
 <?php
+//require 'controlador/ikasleak_controller.php';
 foreach ($data as $row) {
     echo ($row['izena'] . " - " . $row['email'] . " ");
     echo '<a href="irakasgaiak_index.php?id=' . $row['id'] . '">irakasgaiak</a>';
     echo ' - ';
-    echo '<a href = "vista/aldatuDatuak.php?id=' . $row['id'] . '" value=1>aldatu</a>';
+    echo '<a href = "vista/aldatuDatuak.php?id=' . $row['id'] . '">aldatu</a>';
     echo ' - ';
-    echo '<a href = "controlador/ikasleak_controller.php?id=' . $row['id'] . '" value=2>ezabatu</a>';
+    echo '<a href = "<?php Controladorea::Ezabatu();?>id=' . $row['id'] . '">ezabatu</a>';
     echo '<br>';
 }
 
 /*
- . $row['id']
+echo '<a href = "controlador/ikasleak_controller.php?id=' . $row['id'] . '"<?php Controladorea::Ezabatu();>ezabatu</a>';
+echo '<form action="<?php require("../controlador/ikasleak_controller.php"); Controladorea::Ezabatu()?>">';
+echo '<input type="submit" value="ezabatu">';
+echo '</form>';
+
+echo '<a href = "controlador/ikasleak_controller.php?id=' . $row['id'] . '"action="<?php Controladorea::Ezabatu();?>">ezabatu</a>';
+?>
+    <!--a href = "<?php require("../controlador/ikasleak_controller.php")?>"action="<?php Controladorea::Ezabatu();?>">ezabatu</a-->
+    <?php
+ . $row['id'] 
 echo '<a href="?page=editar&id=<?= $row['id']; ?>" type="a" class="btn btn-info">irakasgaiak</a>';
      echo '<a href="irakasgaienTaula.php?id=' . $row['id'] . '">irakasgaiak</a>';  id2=' . $row['id'] . ' 
 <h1>Ikasleak</h1>
 <ul>
+require '../controlador/ikasleak_controller.php';
+Controladorea::TaulaOsatu();
     <?php foreach ($ikasleak as $izena): ?>
         <li><?= htmlspecialchars($izena) ?>?></li>
         <?php endforeach; ?>

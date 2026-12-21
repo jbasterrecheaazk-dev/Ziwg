@@ -8,7 +8,7 @@
 </head>
 <body>
     <form action="<?php require("../controlador/ikasleak_controller.php");
-        Controladorea::Gehitu();?>">
+        Controladorea::Gehitu()?>">
     <!--form action="../db/gehitu.php"-->
         <input type="text" name="izena" placeholder="izena">
         <input type="text" name="email" placeholder="email">
@@ -33,5 +33,7 @@
     <!--
     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Pariatur, veniam modi. Dicta dolore ullam fugiat. Temporibus placeat harum et tempora autem nostrum molestiae repudiandae dolore aliquam, aspernatur a vero ipsam.</p>
     -->
+    <br>
+    <a href="../index.php">itzuli</a>
 </body>
 </html>

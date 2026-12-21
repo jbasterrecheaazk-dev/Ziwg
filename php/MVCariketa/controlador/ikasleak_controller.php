@@ -1,16 +1,27 @@
 <?php
-
 class Controladorea {
+    public static function Ezabatu() {
+        if (isset($_GET['id'])) {
+            $id = $_GET['id'];
+            require_once '../db/db.php';
+            connect::EzabatuAldatzekoDatuak();
+        }
+        /*echo '<p>ggg</p>';*/
+        header("Location: ../index.php");
+    }
     public static function TaulaOsatu() {
         if (isset($_GET['id'])) {
             $id = $_GET['id'];
             require_once '../db/db.php';
             connect::LortuAldatzekoDatuak();
+            //$erab = $_GET['id'];
+            //$emaitza = isset($_GET['izena']);
+            //$emaitza = isset($_GET['email']);
             /*$mysql = new mysqli("localhost","root","","ikasleak");
             $emaitza = $mysql->query("SELECT * FROM ikasleak WHERE id=" . $id . ";");
             $erab = $emaitza->fetch_assoc();
             $mysql->close();*/
-            header("Location: ../vista/aldatuDatuak.php");
+            //header("Location: ../vista/aldatuDatuak.php");
         }
     }
     public static function Taula() {
@@ -26,6 +37,17 @@ class Controladorea {
     $email = $_GET['email'];
     require_once __DIR__ . '/../db/db.php';
     connect::GehituDatuak();
+    
+    header("Location: ../index.php");
+        }
+    }
+    public static function Aldatu() {
+        if (isset($_GET['id']) && isset($_GET['izena']) && isset($_GET['email'])) {
+    $id = $_GET['id'];
+    $izena = $_GET['izena'];
+    $email = $_GET['email'];
+    require_once __DIR__ . '/../db/db.php';
+    connect::AldatuDatuak();
     
     header("Location: ../index.php");
         }
