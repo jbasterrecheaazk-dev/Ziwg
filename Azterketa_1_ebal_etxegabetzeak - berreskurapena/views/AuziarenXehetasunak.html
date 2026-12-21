@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="eu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. auziaren xehetasunak</title>
+    <!-- Framework CSS Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="bg-light">
+
+    <div class="container my-4">
+        <!-- Encabezado y acciones principales -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="mb-0"><i class="fa-solid fa-scale-balanced me-2"></i>Auziaren xehetasunak</h2>
+            <div>
+                <a href="" class="btn btn-secondary me-1">
+                    <i class="fa-solid fa-arrow-left me-1"></i> Itzuli
+                </a>
+            </div>
+        </div>
+
+        <!-- Ficha con los datos clave del Litigio -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="card-title mb-0">
+                    <i class="fa-solid fa-house-chimney-user me-2"></i>Ahmed Benali familia                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <p class="mb-2">
+                            <strong><i class="fa-solid fa-hashtag text-muted me-1"></i>Auziaren IDa:</strong>
+                            2                        </p>
+                        <p class="mb-2">
+                            <strong><i class="fa-solid fa-location-dot text-muted me-1"></i>Helbidea:</strong>
+                            Avenida del Sur 12, 1ºA                        </p>
+                        <p class="mb-2">
+                            <strong><i class="fa-solid fa-city text-muted me-1"></i>Hiria:</strong>
+                            Barcelona                        </p>
+                    </div>
+                    <div class="col-md-6">
+                        <p class="mb-2">
+                            <strong><i class="fa-solid fa-flag text-muted me-1"></i>Egoera:</strong>
+                                                        <span class="badge bg-danger">Geldiarazita</span>
+                        </p>
+                        <p class="mb-2">
+                            <strong><i class="fa-solid fa-euro-sign text-muted me-1"></i>Aurreikusitako legezko gastuak:</strong>
+                            1.800,00 €
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabla con las aportaciones asociadas -->
+        <div class="card shadow-sm">
+            <div class="card-header bg-dark text-white d-flex justify-content-between align-items-center">
+                <h5 class="card-title mb-0">
+                    <i class="fa-solid fa-hand-holding-dollar me-2"></i>Auziaren ekarpenak
+                </h5>
+            </div>
+            <div class="card-body p-0">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover mb-0 align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th scope="col" style="width: 80px;">ID</th>
+                                <th scope="col">Emailearen izena</th>
+                                <th scope="col">Emailearen helbide elektronikoa</th>
+                                <th scope="col" class="text-end">Ekarpenaren zenbatekoa (€)</th>
+                                <th scope="col" class="text-center" style="width: 120px;">Ekintzak</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                                                                                                                                    <tr>
+                                        <td>3</td>
+                                        <td>María Luisa Gómez</td>
+                                        <td>
+                                                                                            <a href="mailto:mluisa@email.com" class="text-decoration-none">
+                                                    mluisa@email.com                                                </a>
+                                                                                    </td>
+                                        <td class="text-end font-monospace fw-bold">
+                                            200,00 €
+                                        </td>
+                                        <td class="text-center">
+                                            <!-- Redirige a la pantalla de confirmación -->
+                                            <a href=""
+                                                class="btn btn-sm btn-outline-danger"
+                                                title="Ekarpena ezabatu">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                                                        <tr>
+                                        <td>4</td>
+                                        <td>Sindicato de Inquilinas</td>
+                                        <td>
+                                                                                            <a href="mailto:info@sindicato.org" class="text-decoration-none">
+                                                    info@sindicato.org                                                </a>
+                                                                                    </td>
+                                        <td class="text-end font-monospace fw-bold">
+                                            600,00 €
+                                        </td>
+                                        <td class="text-center">
+                                            <!-- Redirige a la pantalla de confirmación -->
+                                            <a href=""
+                                                class="btn btn-sm btn-outline-danger"
+                                                title="Ekarpena ezabatu">
+                                                <i class="fa-solid fa-trash"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                                                                    </tbody>
+                                                    <tfoot class="table-light fw-bold">
+                                <tr>
+                                    <td colspan="3" class="text-end">Bildutakoa guztira:</td>
+                                    <td class="text-end text-success font-monospace fs-6">
+                                        800,00 €
+                                    </td>
+                                    <td></td>
+                                </tr>
+                            </tfoot>
+                                            </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
